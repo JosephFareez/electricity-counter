@@ -54,3 +54,7 @@ The compiled executable will be created at `dist/Обработка показа
 - `app_icon.ico` — Multi-resolution application icon
 - `excel_processor.spec` — PyInstaller build configuration
 - `requirements.txt` — Python dependencies
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
